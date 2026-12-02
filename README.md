@@ -1,4 +1,3 @@
-INTERN ID:CIS441
 
 # SparkyFitness
 
